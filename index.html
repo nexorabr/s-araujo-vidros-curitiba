@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>S. Araujo Vidros | Vidraçaria em Curitiba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--ink:#0c1a26;--ink2:#14283a;--brass:#d2a85a;--ice:#eaf1f4;--tx:#10202c}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Red Hat Text',sans-serif;color:var(--tx);background:var(--ice);line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.n{font-family:'Red Hat Display',sans-serif;line-height:1.02}
+.w{padding:0 20px;max-width:1160px;margin:0 auto}
+.bt,.bt2{display:inline-block;background:var(--brass);color:#0c1a26;font-weight:800;padding:15px 22px;text-decoration:none;font-family:'Red Hat Display';letter-spacing:.01em;border-radius:2px}
+.bt2{background:transparent;color:#fff;border:2px solid #fff}
+.dk{background:var(--ink);color:#fff}
+.top{display:grid;grid-template-columns:minmax(0,1fr);}
+.top .pic0{aspect-ratio:4/5;overflow:hidden}.top .pic0 img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:34px 20px 44px}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);font-weight:700;margin-bottom:14px}
+h1{font-size:clamp(2.5rem,11vw,4.6rem);font-weight:900;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--brass)}
+.top p.l{margin:18px 0 26px;font-size:1.08rem;color:#c9d6de;max-width:34em}
+.cta{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.nota{background:var(--brass);color:#0c1a26;padding:16px 20px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;justify-content:center}
+.nota b{font-family:'Red Hat Display';font-size:2rem;font-weight:900}
+section{padding:64px 0}
+h2{font-size:clamp(2rem,8vw,3.3rem);font-weight:900;letter-spacing:-.015em;margin-bottom:14px}
+.sub{max-width:38em;color:#41566a;margin-bottom:30px}
+.dk .sub{color:#b9c9d4}
+.sv{background:#fff;margin-bottom:22px;border-top:5px solid var(--ink);display:grid;grid-template-columns:minmax(0,1fr)}
+.pic{overflow:hidden}
+.sv .pic{aspect-ratio:4/3}.sv .pic img{width:100%;height:100%;object-fit:cover}
+.sv .tx{padding:22px 22px 26px}
+.sv h3{font-size:1.7rem;font-weight:800;margin:6px 0 8px}
+.sv p{margin-bottom:18px;color:#3b4f5e}
+.n{color:#9a7a36;font-weight:800;font-size:.95rem;letter-spacing:.1em}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal figure{aspect-ratio:3/4;overflow:hidden;background:#14283a}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure:first-child{grid-column:1/-1;aspect-ratio:4/3}
+
+.pas{display:grid;gap:18px;counter-reset:p;grid-template-columns:minmax(0,1fr)}
+.pas div{border-left:4px solid var(--brass);padding:6px 0 6px 20px}
+.pas b{font-family:'Red Hat Display';font-size:1.5rem;display:block;margin-bottom:4px}
+.pas span{color:#b9c9d4}
+blockquote{background:#fff;color:var(--tx);padding:26px 24px;margin-bottom:16px;border-left:5px solid var(--ink)}
+blockquote .st{color:#b8892b;letter-spacing:.14em;margin-bottom:10px}
+blockquote p{font-size:1.05rem;margin-bottom:12px}
+cite{font-style:normal;font-weight:700;color:#41566a;font-size:.9rem}
+form[data-pedido]{background:var(--ink2);padding:28px 22px;color:#fff}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+legend{font-family:'Red Hat Display';font-weight:800;font-size:1.4rem;margin-bottom:12px}
+form label{display:block}
+fieldset label{border:2px solid #3b5468;padding:13px 14px;cursor:pointer;color:#fff}
+fieldset label:has(input[type=checkbox]:checked){background:var(--brass);border-color:var(--brass);color:#0c1a26;font-weight:700}
+label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+form input[type=text]{width:100%;padding:13px;margin:8px 0 16px;border:2px solid #3b5468;background:#0c1a26;color:#fff;font:inherit}
+[data-msg]{background:#0c1a26;padding:14px;margin-bottom:18px;color:#d5e1e9;font-size:.95rem}
+details{background:#fff;border-top:3px solid var(--ink);padding:18px 20px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer;font-family:'Red Hat Display';font-size:1.1rem}
+details p{margin-top:10px;color:#3b4f5e}
+.hr{display:grid;gap:8px;max-width:420px;margin-top:10px}
+.hr div{display:flex;justify-content:space-between;border-bottom:1px solid #2c4357;padding:8px 0}
+footer{background:#07111a;color:#9db0be;padding:34px 20px 120px;font-size:.9rem}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}.fix a{display:block;box-shadow:0 8px 24px #0006}
+@media(min-width:900px){
+.top{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:100vh;max-height:900px}
+.top .tx{order:1;padding:80px 6vw 60px;align-self:center}.top .pic0{order:2;aspect-ratio:auto}
+.cta{flex-direction:row}
+.sv{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:stretch}.sv .pic{aspect-ratio:auto;min-height:340px}.sv .tx{align-self:center;padding:34px}
+.sv:nth-child(even) .pic{order:2}
+.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal figure:first-child{grid-column:span 2;aspect-ratio:4/3}.gal figure:last-child{grid-column:span 2;aspect-ratio:4/3}
+.pas{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}blockquote{margin:0}
+.fix{display:none}}
+</style></head><body>
+<header class="dk top"><div class="pic0"><img src="img/hero.jpg" alt="Guarda-corpo de vidro em escada instalado pela S. Araujo Vidros" fetchpriority="high"></div>
+<div class="tx"><p class="eyebrow" data-abre="0">Vidraçaria em Curitiba</p><h1 data-abre="1">Vidro sob medida, <em>instalado com capricho.</em></h1>
+<p class="l" data-abre="2">Guarda-corpo, box de banheiro, espelhos e prateleiras de vidro. Atendemos em Curitiba, a partir de Santa Cândida. Mande foto e medida e peça seu orçamento.</p>
+<div class="cta" data-abre="3"><a data-btn class="bt" href="https://wa.me/5541996487720?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a><a data-btn class="bt2" href="#servicos">Ver serviços</a></div></div></header>
+<div class="nota"><b>5,0 ★</b><span>nota no Google · 49 avaliações de clientes</span></div>
+<section id="servicos"><div class="w"><h2 data-entra="sobe">O que a gente faz</h2><p class="sub">Cada serviço abaixo é um trabalho feito pela S. Araujo Vidros. Escolha o seu e peça o orçamento direto no WhatsApp.</p><article class="sv" data-entra="foto"><div class="pic"><img src="img/s1.jpg" alt="Guarda-corpo de vidro" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Guarda-corpo de vidro</h3><p>Para escada e varanda, com vidro temperado e fixação em inox.</p><a data-btn class="bt" href="https://wa.me/5541996487720?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20guarda-corpo%20de%20vidro." target="_blank" rel="noopener">Orçar guarda-corpo de vidro</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s2.jpg" alt="Box de banheiro" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Box de banheiro</h3><p>Vidro de box instalado com acabamento limpo, do jeito que o cliente pediu.</p><a data-btn class="bt" href="https://wa.me/5541996487720?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20box%20de%20banheiro." target="_blank" rel="noopener">Orçar box de banheiro</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s3.jpg" alt="Espelho de banheiro" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Espelho de banheiro</h3><p>Espelho sob medida para a bancada, de parede a parede.</p><a data-btn class="bt" href="https://wa.me/5541996487720?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20espelho%20de%20banheiro." target="_blank" rel="noopener">Orçar espelho de banheiro</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s4.jpg" alt="Espelho de sala" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Espelho de sala</h3><p>Espelho grande que amplia o ambiente e reflete a luz da casa.</p><a data-btn class="bt" href="https://wa.me/5541996487720?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20espelho%20de%20sala." target="_blank" rel="noopener">Orçar espelho de sala</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s5.jpg" alt="Prateleiras e estantes de vidro" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Prateleiras e estantes de vidro</h3><p>Estantes com prateleiras de vidro e espelho para sala e living.</p><a data-btn class="bt" href="https://wa.me/5541996487720?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20prateleiras%20e%20estantes%20de%20vidro." target="_blank" rel="noopener">Orçar prateleiras e estantes de vidro</a></div></article></div></section>
+<section class="dk"><div class="w"><h2>Trabalhos feitos</h2><p class="sub">Fotos de instalações reais: escadas, banheiros, salas e estantes.</p><div class="gal"><figure><img src="img/g1.jpg" alt="Trabalho feito pela S. Araujo Vidros" loading="lazy"></figure><figure><img src="img/g2.jpg" alt="Trabalho feito pela S. Araujo Vidros" loading="lazy"></figure><figure><img src="img/g3.jpg" alt="Trabalho feito pela S. Araujo Vidros" loading="lazy"></figure><figure><img src="img/g4.jpg" alt="Trabalho feito pela S. Araujo Vidros" loading="lazy"></figure><figure><img src="img/g5.jpg" alt="Trabalho feito pela S. Araujo Vidros" loading="lazy"></figure><figure><img src="img/g6.jpg" alt="Trabalho feito pela S. Araujo Vidros" loading="lazy"></figure><figure><img src="img/g7.jpg" alt="Trabalho feito pela S. Araujo Vidros" loading="lazy"></figure></div></div></section>
+<section><div class="w"><h2>Como funciona</h2><p class="sub">Sem complicação: você conversa direto pelo WhatsApp.</p><div class="pas"><div><b>1. Mande uma mensagem</b>Conte o que precisa e, se puder, mande uma foto do local.</div><div><b>2. Receba o orçamento</b>Com as informações, passamos o valor do serviço.</div><div><b>3. Serviço feito</b>Combinado o orçamento, o vidro é instalado no seu local.</div></div></div></section>
+<section class="dk"><div class="w"><h2>Quem deu 5 estrelas</h2><p class="sub">Avaliações de clientes no Google, do jeito que foram escritas.</p><div class="rv"><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>“Temos parceria com o Sérgio a um bom tempo e nunca decepciona, sempre auxilia com prontidão, tira dúvidas e atende com excelência também aos nossos clientes quando indicamos o serviço.”</p><cite>Fernanda L. · no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>“Trabalho realizado nota 10<br>Parabéns<br>Box do banheiro ficou perfeito, agradeço ao Sérgio pelo ótimo atendimento é um profissional 100%”</p><cite>Riclav C. · no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>“Atendimento excelente e serviços de ótima qualidade! Fui muito bem atendida e consegui o serviço com rapidez e eficiência. Muito satisfeita indico de olhos fechados e se precisar novamente voltarei a contratar os serviços”</p><cite>Samara E. · no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>“Excelente atendimento do início ao fim! A equipe foi muito atenciosa, cumpriu o prazo combinado e o serviço ficou impecável. Os vidros são de ótima qualidade e a instalação foi feita com muito cuidado. Recomendo a empresa pela confiança, profissionalismo e pelo excelente atendimento.”</p><cite>Milena F. · no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>“Que capricho desse profissional, trabalho muito bem feito, pois foi serviços com detalhes e ficou perfeito como o esperado.”</p><cite>Vanessa L. · no Google</cite></blockquote></div></div></section>
+<section><div class="w"><h2>Monte o pedido de orçamento</h2><p class="sub">Marque o que você precisa. A mensagem se escreve sozinha e você só envia.</p>
+<form data-pedido="5541996487720" data-oi="Oi! Vim pelo site e quero um orçamento de" data-verbo="pedir" data-vazio="serviço em vidro" data-fim="Pode me passar um orçamento?">
+<fieldset><legend>Que serviço você precisa?</legend><label><input type="checkbox" value="guarda-corpo de vidro" checked>Guarda-corpo de vidro</label><label><input type="checkbox" value="box de banheiro">Box de banheiro</label><label><input type="checkbox" value="espelho de banheiro">Espelho de banheiro</label><label><input type="checkbox" value="espelho de sala">Espelho de sala</label><label><input type="checkbox" value="prateleiras de vidro">Prateleiras de vidro</label><label><input type="checkbox" value="outro serviço em vidro">Outro serviço em vidro</label></fieldset>
+<label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Santa Cândida, box de 1,20 m">
+<p data-msg aria-live="polite">Oi! Vim pelo site e quero pedir um orçamento.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5541996487720" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="w" style="padding-top:0"><h2>Dúvidas</h2><p class="sub">As respostas mais comuns.</p>
+<details><summary>Onde vocês atendem?</summary><p>Em Curitiba. A loja fica em Santa Cândida. Para outros bairros, é só perguntar no WhatsApp.</p></details>
+<details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (41) 99648-7720. Diga o serviço e o bairro e, se possível, envie uma foto do local.</p></details>
+<details><summary>Qual o valor?</summary><p>Depende do serviço e da medida. Pergunte no WhatsApp e passamos o orçamento.</p></details>
+<details><summary>Qual o horário de atendimento?</summary><p>De segunda a sexta, das 8h às 19h, e aos sábados, das 8h às 12h. Domingo fechado.</p></details>
+<details><summary>Que tipos de serviço em vidro vocês fazem?</summary><p>Guarda-corpo de vidro, box de banheiro, espelhos e prateleiras ou estantes de vidro. Para outro serviço, pergunte no WhatsApp.</p></details></div></section>
+<section class="dk"><div class="w"><h2>Horário e endereço</h2><p class="sub">Santa Cândida, Curitiba - PR, CEP 82640-250.</p><div class="hr"><div><span>Segunda a sexta</span><b>08:00 – 19:00</b></div><div><span>Sábado</span><b>08:00 – 12:00</b></div><div><span>Domingo</span><b>Fechado</b></div></div><p style="margin-top:26px"><a data-btn class="bt" href="https://wa.me/5541996487720?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp (41) 99648-7720</a></p></div></section>
+<footer>S. Araujo Vidros · Santa Cândida, Curitiba - PR</footer>
+<div class="fix" id="fix"><a data-btn class="bt" href="https://wa.me/5541996487720?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<script>var f=document.getElementById('fix');addEventListener('scroll',function(){f.classList.toggle('on',scrollY>700)},{passive:true});</script>
+<script src="kit.js" defer></script></body></html>
